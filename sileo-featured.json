@@ -1,0 +1,13 @@
+{
+	"class": "FeaturedBannersView",
+	"itemSize": "{296, 148}",
+	"itemCornerRadius": 8,
+	"banners": [
+		{
+			"url": "https://raw.githubusercontent.com/SimonArs/sairepo/refs/heads/main/banners/InvertaWall.png",
+			"title": "InvertaWall",
+			"package": "com.simonars.invertawall",
+			"hideShadow": false
+		}
+	]
+}
