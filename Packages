@@ -1,0 +1,34 @@
+Package: com.simonars.invertawall
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Simon Ars
+Installed-Size: 420
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
+Filename: debs/InvertaWall-1.0.0-rootless.deb
+Size: 32382
+MD5sum: c6a632e01703873238c6630b94569b59
+SHA1: 4605f23cd45948aa96d3ced9a98839f296bd616f
+SHA256: 2ba805c7372f23d7a94363164b1f97a9b479c5aae2cc39339280694a36d864d1
+Section: Tweaks
+Description: Swaps light and dark variants of stock wallpapers
+Author: Simon Ars
+Icon: https://raw.githubusercontent.com/SimonArs/InvertaWall/main/sileo.png
+Name: InvertaWall
+
+Package: com.simonars.invertawall
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Simon Ars
+Installed-Size: 420
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0), firmware (<< 15.0)
+Filename: debs/InvertaWall-1.0.0-rootful.deb
+Size: 32440
+MD5sum: 87cf0909a84a1445f3c3ca4010659fce
+SHA1: e087c87a3593c9955a434cbe36f47f0aad3b71f7
+SHA256: c6c60d2b129d8255557030b785613ba5874a25589fa066d00152763d526da8de
+Section: Tweaks
+Description: Swaps light and dark variants of stock wallpapers
+Author: Simon Ars
+Icon: https://raw.githubusercontent.com/SimonArs/InvertaWall/main/sileo.png
+Name: InvertaWall
+
